@@ -1,0 +1,14 @@
+﻿source,split,model,n_params,action_nll,winner_nll,joint_nll,diff_vs_base,se_diff_vs_base,notes
+historical_final_log,validation_400,base_16,16,18.41212175,1.68717744,20.09929919775628,0.0,0.0,historical E12_final.log; validation repeatedly used
+historical_final_log,validation_400,shared_14,14,18.41069422,1.68648834,20.097182560063676,-0.0021166376926055035,0.0011215393145917031,historical E12_final.log; validation repeatedly used
+historical_final_log,validation_400,shift_17,17,18.41100815,1.68873434,20.099742481023917,0.00044328326763663274,0.0011467289783533524,historical E12_final.log; validation repeatedly used
+historical_final_log,full_2000,base_16,16,18.01959976,1.69219652,19.711796282105965,0.0,0.0,historical E12_final.log
+historical_final_log,full_2000,shared_14,14,18.01960638,1.69219033,19.7117967097164,4.2761042985756117e-07,2.0919146447034967e-05,historical E12_final.log
+historical_final_log,full_2000,shift_17,17,18.01959227,1.69220391,19.711796182592824,-9.9513143328539e-08,2.1326552557081737e-05,historical E12_final.log
+rerun_organized_code,validation_400,base_16,16,18.412121756491928,1.6871774426009674,20.099299199092897,0.0,0.0,rerun with src/estimate.py
+rerun_organized_code,validation_400,shared_14,14,18.410694216978957,1.686488340426177,20.09718255740513,-0.0021166416877666,0.0011229442202247,rerun with src/estimate.py
+rerun_organized_code,validation_400,shift_17,17,18.410990724036907,1.6887026274610104,20.09969335149792,0.000394152405024,0.001202767411155,rerun with src/estimate.py; shift validation differs from legacy local optimum
+rerun_organized_code,full_2000,base_16,16,18.019599761534305,1.6921965205727616,19.711796282107063,0.0,0.0,rerun with src/estimate.py
+rerun_organized_code,full_2000,shared_14,14,18.01960637735525,1.6921903323609155,19.711796709716168,4.276091017419714e-07,2.09243064569016e-05,rerun with src/estimate.py
+rerun_organized_code,full_2000,shift_17,17,18.019592257850583,1.6922039247049028,19.71179618255549,-9.955157578966925e-08,2.1376233859101653e-05,rerun with src/estimate.py
+E16_fine_grid_report,full_2000,base_16,16,18.01959974224153,1.6921965398443286,19.71179628208586,0.0,0.0,E16 0.125-grid best; main parameter result

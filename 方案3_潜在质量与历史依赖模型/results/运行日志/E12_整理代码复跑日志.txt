@@ -1,0 +1,11 @@
+data 13917 rows 2000 contests sha 4bc1c942dd760d07d793eb7f0547a34d9ed382d8a933cdd521cc429a0d894aa0
+train_validation base conv True joint_eval 20.099299199 action 18.41212176 winner 1.68717744 seconds 4.8 grad 1.282e-06
+train_validation shared conv True joint_eval 20.097182557 action 18.41069422 winner 1.68648834 seconds 3.9 grad 9.031e-07
+train_validation shift conv True joint_eval 20.099693351 action 18.41099072 winner 1.68870263 seconds 39.4 grad 3.551e-04
+full_sample base conv True joint_eval 19.711796282 action 18.01959976 winner 1.69219652 seconds 12.0 grad 3.133e-06
+full_sample base probability_checks {'mid_strategy_sum_max_error': 2.220446049250313e-16, 'late_strategy_sum_max_error': 4.440892098500626e-16, 'path_mass_sum_error': 1.1102230246251565e-16, 'winner_sum_max_error': 1.7763568394002505e-15, 'contests_checked': 2000}
+full_sample shared conv True joint_eval 19.71179671 action 18.01960638 winner 1.69219033 seconds 8.7 grad 1.359e-06
+full_sample shared probability_checks {'mid_strategy_sum_max_error': 3.3306690738754696e-16, 'late_strategy_sum_max_error': 4.440892098500626e-16, 'path_mass_sum_error': 0.0, 'winner_sum_max_error': 1.9984014443252818e-15, 'contests_checked': 2000}
+full_sample shift conv True joint_eval 19.711796183 action 18.01959226 winner 1.69220392 seconds 31.5 grad 1.580e-06
+full_sample shift probability_checks {'mid_strategy_sum_max_error': 3.3306690738754696e-16, 'late_strategy_sum_max_error': 3.3306690738754696e-16, 'path_mass_sum_error': 0.0, 'winner_sum_max_error': 8.881784197001252e-16, 'contests_checked': 2000}
+wrote results/E12_复跑_模型对比.csv

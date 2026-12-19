@@ -1,0 +1,8 @@
+# Verified in this repository with Python 3.11.5.
+# The E16 fine-grid report was produced by the original authors with
+# Python 3.13.5, torch 2.10.0+cpu, numpy 2.3.5, scipy 1.17.0.
+numpy==2.1.2
+scipy==1.17.1
+pandas==2.2.3
+openpyxl==3.1.5
+torch==2.12.0

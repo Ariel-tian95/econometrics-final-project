@@ -1,0 +1,64 @@
+﻿model,split,grid,n_params,is_main,parameter,estimate,source
+E12_base_E16_fine_grid,full_sample,0.125,16,1,alpha2_R,-1.1469688714964443,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,alpha2_V,-1.135458331076422,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,alpha2_B,-1.1534816500514344,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,theta2_R,-0.18660276123878045,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,theta2_V,-0.033855792513474876,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,theta2_B,-0.2570008589211611,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,alpha3_R,-0.6747899267522744,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,alpha3_V,-0.6544613836285371,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,alpha3_B,-0.698595513967808,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,theta3_R,-0.14328776909540533,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,theta3_V,-0.14606997966016252,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,theta3_B,-0.14512492122960555,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,mu_R,0.8166064592404191,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,mu_V,0.3647671750983595,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,mu_B,0.8390759502726753,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E16_fine_grid,full_sample,0.125,16,1,history,0.808621224941904,results/E16_fine_grid_report.json (runs[-1].best.x)
+E12_base_E12_refit,full_sample,0.125,16,0,alpha2_R,-1.14696793,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,alpha2_V,-1.1354582,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,alpha2_B,-1.15348257,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,theta2_R,-0.18661418,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,theta2_V,-0.03385328,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,theta2_B,-0.25699175,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,alpha3_R,-0.67478719,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,alpha3_V,-0.65446112,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,alpha3_B,-0.69859609,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,theta3_R,-0.14329854,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,theta3_V,-0.14607498,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,theta3_B,-0.14512752,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,mu_R,0.81662449,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,mu_V,0.36477192,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,mu_B,0.83907621,results/运行日志/E12_final.log
+E12_base_E12_refit,full_sample,0.125,16,0,history,0.80862945,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,alpha2_R,-1.14720056,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,alpha2_V,-1.13553164,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,alpha2_B,-1.15340664,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,theta2_R,-0.18875082,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,theta2_V,-0.03219929,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,theta2_B,-0.25661242,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,alpha3_R,-0.67418852,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,alpha3_V,-0.65493609,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,alpha3_B,-0.69870516,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,theta3_shared,-0.14484939,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,mu_R,0.81885697,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,mu_V,0.36247583,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,mu_B,0.83859238,results/运行日志/E12_final.log
+shared,full_sample,0.125,14,0,history,0.80862693,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,alpha2_R,-1.14790513,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,alpha2_V,-1.13325042,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,alpha2_B,-1.15591521,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,theta2_R,-0.22769752,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,theta2_V,-0.06888943,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,theta2_B,-0.29812224,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,alpha3_R,-0.67290152,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,alpha3_V,-0.65232755,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,alpha3_B,-0.69675845,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,theta3_R,-0.13729455,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,theta3_V,-0.14056025,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,theta3_B,-0.13892091,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,mu_R,0.86183635,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,mu_V,0.40950638,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,mu_B,0.8839824,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,history,0.80364066,results/运行日志/E12_final.log
+shift,full_sample,0.125,17,0,mu_late_shift,-0.05216894,results/运行日志/E12_final.log
