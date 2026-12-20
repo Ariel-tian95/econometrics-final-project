@@ -1,0 +1,2 @@
+{'gamma_delta': np.float64(-0.072139698945344), 'se': np.float64(0.027164469465947968), 'lower': np.float64(-0.125382059098602), 'upper': np.float64(-0.018897338792085987), 'top_Q1_only': np.int64(0), 'top_Q0_only': np.int64(6), 'exact_p': np.float64(0.03125)}
+Passed validation-only ID audit, 64 optimization stages, profile, IC, normalization and figure checks.
