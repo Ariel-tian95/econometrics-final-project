@@ -1,0 +1,7 @@
+All split IDs, 18 paired comparisons, normalization and history OR checks passed. 2835.0 4270.0 1683.0 5129.0
+   name        metric  estimate      low     high
+  mu_RB expected_gain  0.759535 0.657754 0.868480
+  mu_RB      positive  0.721523 0.670467 0.768386
+   mu_V expected_gain  0.444383 0.345720 0.558762
+   mu_V      positive  0.534985 0.455654 0.612945
+history    odds_ratio  2.023363 1.881471 2.175956
