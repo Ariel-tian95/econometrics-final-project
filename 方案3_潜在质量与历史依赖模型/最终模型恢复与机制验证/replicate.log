@@ -1,0 +1,33 @@
+S3 replicates 2000 size 2716 min valid 1999
+S0 replicates 2000 size 2716 min valid 1997
+S5 replicates 2000 size 2716 min valid 1999
+Q1 replicates 2000 size 2716 min valid 1997
+model       stat          stage  total  available  inside  min_count     rmse
+   Q1       lift           late     28         28    27.0         47 0.239579
+   Q1       lift            mid     28         28    27.0         29 0.230961
+   Q1       lift           path    112        112   110.0          4 0.590163
+   Q1      share           late      4          4     4.0       2716 0.009856
+   Q1      share            mid      4          4     3.0       2716 0.011992
+   Q1 transition late_given_mid     16         16    16.0        402 0.016528
+   Q1        win           path     16         16    15.0         91 0.029090
+   S0       lift           late     28         28    28.0         47 0.238849
+   S0       lift            mid     28         28    27.0         29 0.231881
+   S0       lift           path    112        112   108.0          4 0.587690
+   S0      share           late      4          4     4.0       2716 0.009861
+   S0      share            mid      4          4     3.0       2716 0.011996
+   S0 transition late_given_mid     16         16    16.0        402 0.016504
+   S0        win           path     16         16    15.0         91 0.028753
+   S3       lift           late     28         28    27.0         47 0.239786
+   S3       lift            mid     28         28    27.0         29 0.234026
+   S3       lift           path    112        112   109.0          4 0.590796
+   S3      share           late      4          4     4.0       2716 0.009850
+   S3      share            mid      4          4     3.0       2716 0.012016
+   S3 transition late_given_mid     16         16    16.0        402 0.016549
+   S3        win           path     16         16    15.0         91 0.029309
+   S5       lift           late     28         28    28.0         47 0.243507
+   S5       lift            mid     28         28    28.0         29 0.238537
+   S5       lift           path    112        112   108.0          4 0.597783
+   S5      share           late      4          4     4.0       2716 0.009851
+   S5      share            mid      4          4     3.0       2716 0.011963
+   S5 transition late_given_mid     16         16    16.0        402 0.016552
+   S5        win           path     16         16    15.0         91 0.029859
